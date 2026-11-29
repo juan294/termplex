@@ -4,7 +4,7 @@ Complete usage reference for termplex.
 
 ## Prerequisites
 
-- **Node.js >= 18**
+- **Node.js >= 20**
 - **tmux** -- installed automatically on first launch if missing
   - macOS: via Homebrew (`brew install tmux`)
   - Linux: via apt-get, dnf, yum, or pacman (auto-detected)
