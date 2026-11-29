@@ -8,7 +8,7 @@ Open a configurable tmux workspace from any terminal.
 
 Start your editors, Git UI, and dev server together on macOS or Linux. Pick a built-in layout or store each project’s pane commands in a `.termplex` file.
 
-<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="360" /></a>
+<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="100%" /></a>
 
 ## Get started
 
